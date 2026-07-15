@@ -1,0 +1,67 @@
+syntax = "proto3";
+
+package hoard.v1;
+
+option go_package = "github.com/huskischlender/hoard/api/hoardpb";
+
+service Hoard {
+  rpc Get(GetRequest) returns (GetResponse);
+  rpc Set(SetRequest) returns (SetResponse);
+  rpc Delete(DeleteRequest) returns (DeleteResponse);
+  rpc Stats(StatsRequest) returns (StatsResponse);
+  rpc Replicate(ReplicateRequest) returns (ReplicateResponse);
+}
+
+message GetRequest {
+  string key = 1;
+}
+
+message GetResponse {
+  bytes value = 1;
+  bool found = 2;
+}
+
+message SetRequest {
+  string key = 1;
+  bytes value = 2;
+  int64 ttl_ms = 3;
+}
+
+message SetResponse {}
+
+message DeleteRequest {
+  string key = 1;
+}
+
+message DeleteResponse {
+  bool existed = 1;
+}
+
+message StatsRequest {}
+
+message StatsResponse {
+  string node = 1;
+  uint64 hits = 2;
+  uint64 misses = 3;
+  uint64 evictions = 4;
+  uint64 expirations = 5;
+  int64 entries = 6;
+  int64 bytes = 7;
+  uint64 replication_dropped = 8;
+  uint64 replication_errors = 9;
+}
+
+enum Op {
+  OP_UNSPECIFIED = 0;
+  OP_SET = 1;
+  OP_DELETE = 2;
+}
+
+message ReplicateRequest {
+  Op op = 1;
+  string key = 2;
+  bytes value = 3;
+  int64 ttl_ms = 4;
+}
+
+message ReplicateResponse {}
