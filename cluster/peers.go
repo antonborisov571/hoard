@@ -8,7 +8,7 @@ import (
 	"google.golang.org/grpc"
 	"google.golang.org/grpc/credentials/insecure"
 
-	"github.com/huskischlender/hoard/api/hoardpb"
+	"github.com/antonborisov571/hoard/api/hoardpb"
 )
 
 // DialFunc establishes a raw connection to a peer address.

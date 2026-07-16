@@ -5,7 +5,7 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/huskischlender/hoard/api/hoardpb"
+	"github.com/antonborisov571/hoard/api/hoardpb"
 )
 
 const replicateTimeout = 2 * time.Second

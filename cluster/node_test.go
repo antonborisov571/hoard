@@ -11,7 +11,7 @@ import (
 	"google.golang.org/grpc/credentials/insecure"
 	"google.golang.org/grpc/test/bufconn"
 
-	"github.com/huskischlender/hoard/api/hoardpb"
+	"github.com/antonborisov571/hoard/api/hoardpb"
 )
 
 type testCluster struct {

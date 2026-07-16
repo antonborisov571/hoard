@@ -14,8 +14,8 @@ import (
 	"google.golang.org/grpc/credentials/insecure"
 	"google.golang.org/grpc/test/bufconn"
 
-	"github.com/huskischlender/hoard/api/hoardpb"
-	"github.com/huskischlender/hoard/cluster"
+	"github.com/antonborisov571/hoard/api/hoardpb"
+	"github.com/antonborisov571/hoard/cluster"
 )
 
 type fakeCluster struct {

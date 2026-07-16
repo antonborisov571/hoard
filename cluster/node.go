@@ -7,8 +7,8 @@ import (
 
 	"google.golang.org/grpc"
 
-	"github.com/huskischlender/hoard/api/hoardpb"
-	"github.com/huskischlender/hoard/lru"
+	"github.com/antonborisov571/hoard/api/hoardpb"
+	"github.com/antonborisov571/hoard/lru"
 )
 
 // Node is a hoard cluster member serving the Hoard gRPC service.

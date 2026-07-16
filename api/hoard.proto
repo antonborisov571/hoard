@@ -2,7 +2,7 @@ syntax = "proto3";
 
 package hoard.v1;
 
-option go_package = "github.com/huskischlender/hoard/api/hoardpb";
+option go_package = "github.com/antonborisov571/hoard/api/hoardpb";
 
 service Hoard {
   rpc Get(GetRequest) returns (GetResponse);

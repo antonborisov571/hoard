@@ -1,4 +1,4 @@
-module github.com/huskischlender/hoard
+module github.com/antonborisov571/hoard
 
 go 1.26
 

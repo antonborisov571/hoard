@@ -9,8 +9,8 @@ import (
 
 	"golang.org/x/sync/singleflight"
 
-	"github.com/huskischlender/hoard/api/hoardpb"
-	"github.com/huskischlender/hoard/cluster"
+	"github.com/antonborisov571/hoard/api/hoardpb"
+	"github.com/antonborisov571/hoard/cluster"
 )
 
 // ErrNotFound is returned by Get when the key is absent from the cluster.

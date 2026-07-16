@@ -13,7 +13,7 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/huskischlender/hoard/cluster"
+	"github.com/antonborisov571/hoard/cluster"
 )
 
 func main() {

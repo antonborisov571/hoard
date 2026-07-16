@@ -646,7 +646,7 @@ const file_api_hoard_proto_rawDesc = "" +
 	"\x03Set\x12\x14.hoard.v1.SetRequest\x1a\x15.hoard.v1.SetResponse\x12;\n" +
 	"\x06Delete\x12\x17.hoard.v1.DeleteRequest\x1a\x18.hoard.v1.DeleteResponse\x128\n" +
 	"\x05Stats\x12\x16.hoard.v1.StatsRequest\x1a\x17.hoard.v1.StatsResponse\x12D\n" +
-	"\tReplicate\x12\x1a.hoard.v1.ReplicateRequest\x1a\x1b.hoard.v1.ReplicateResponseB-Z+github.com/huskischlender/hoard/api/hoardpbb\x06proto3"
+	"\tReplicate\x12\x1a.hoard.v1.ReplicateRequest\x1a\x1b.hoard.v1.ReplicateResponseB-Z+github.com/antonborisov571/hoard/api/hoardpbb\x06proto3"
 
 var (
 	file_api_hoard_proto_rawDescOnce sync.Once

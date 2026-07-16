@@ -10,7 +10,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/huskischlender/hoard/client"
+	"github.com/antonborisov571/hoard/client"
 )
 
 const usage = `usage: hoardctl -nodes host:port[,host:port...] <command>
