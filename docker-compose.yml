@@ -1,0 +1,27 @@
+services:
+  hoard1:
+    build: .
+    command: ["-config", "/etc/hoard/node1.yaml"]
+    volumes:
+      - ./deploy:/etc/hoard:ro
+    ports:
+      - "4701:4700"
+      - "9701:9700"
+
+  hoard2:
+    build: .
+    command: ["-config", "/etc/hoard/node2.yaml"]
+    volumes:
+      - ./deploy:/etc/hoard:ro
+    ports:
+      - "4702:4700"
+      - "9702:9700"
+
+  hoard3:
+    build: .
+    command: ["-config", "/etc/hoard/node3.yaml"]
+    volumes:
+      - ./deploy:/etc/hoard:ro
+    ports:
+      - "4703:4700"
+      - "9703:9700"
