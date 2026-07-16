@@ -1,0 +1,11 @@
+listen: 0.0.0.0:4700
+advertise: hoard3:4700
+metricsListen: 0.0.0.0:9700
+nodes:
+  - hoard1:4700
+  - hoard2:4700
+  - hoard3:4700
+maxBytes: 268435456
+maxEntries: 1048576
+defaultTtl: 10m
+sweepInterval: 30s
